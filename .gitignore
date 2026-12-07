@@ -1,20 +1,2 @@
-# Reports and generated output
-reports/*
-!reports/.gitkeep
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# OS and editor files
 .DS_Store
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Temporary files
-tmp/
-temp/
+node_modules/
